@@ -34,15 +34,6 @@ This is my personal portfolio — one page with my skills, projects, education a
   </tr>
 </table>
 
-## How it works
-
-```mermaid
-flowchart LR
-    Visitor([Visitor]) --> Pages[GitHub Pages]
-    Pages --> HTML[index.html + style.css + js/]
-    HTML --> Sections[Hero · About · Skills · Projects · Education · Contact]
-    Sections --> Resume[Resume PDF download]
-```
 ## What's on the page
 
 - A hero section with my intro
