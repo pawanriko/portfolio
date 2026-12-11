@@ -1,16 +1,38 @@
-# My Portfolio Website
+<h1 align="center">👋 My Portfolio Website</h1>
 
-[![Live site](https://img.shields.io/badge/live-pawanriko.github.io-2ea44f)](https://pawanriko.github.io/portfolio/portfolio/)
-![Top language](https://img.shields.io/github/languages/top/pawanriko/portfolio)
-![Stars](https://img.shields.io/github/stars/pawanriko/portfolio?style=social)
+<p align="center"><b>Pawan Kumar</b> — one dev, end to end. Skills, projects, education and contact on one page.</p>
+
+<p align="center">
+  <a href="https://pawanriko.github.io/portfolio/portfolio/"><img src="https://img.shields.io/badge/Live%20Site-E4405F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Site"></a>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License"></a>
+</p>
+
+<img src="screenshots/live.jpg" alt="Portfolio website hero — PAWAN KUMAR, Full-Stack Developer" width="100%" />
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,git,github)](https://skillicons.dev)
 
 This is my personal portfolio — one page with my skills, projects, education and contact details, plus a button to download my resume. I made it with plain HTML, CSS and JavaScript, no framework. It was one of my first proper web projects.
 
-**Live site:** [pawanriko.github.io/portfolio/portfolio/](https://pawanriko.github.io/portfolio/portfolio/)
+## Try it live
 
-**Resume:** [Pawan_Kumar_Resume.pdf](https://pawanriko.github.io/portfolio/portfolio/Pawan_Kumar_Resume.pdf) — my one-page resume; the site's Resume button downloads the same file.
+<table>
+  <tr>
+    <td valign="top">
+
+**🌐 Live site:** [pawanriko.github.io/portfolio/portfolio/](https://pawanriko.github.io/portfolio/portfolio/)
+
+**📄 Resume:** [Pawan_Kumar_Resume.pdf](https://pawanriko.github.io/portfolio/portfolio/Pawan_Kumar_Resume.pdf) — my one-page resume; the site's Resume button downloads the same file.
+
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/qr-live.png" alt="QR code to open the portfolio" width="150" /><br/>
+      <sub><b>Scan to open<br/>on your phone</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## How it works
 
