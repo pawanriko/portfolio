@@ -10,6 +10,14 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License"></a>
 </p>
 
+<p align="center">
+  <img src=".github/images/animated-header.svg" alt="Pawan Kumar animated banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src=".github/images/typing.svg" alt="Pawan Kumar rotating taglines" width="620" />
+</p>
+
 <img src="screenshots/live.jpg" alt="Portfolio website hero — PAWAN KUMAR, Full-Stack Developer" width="100%" />
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,git,github)](https://skillicons.dev)
@@ -33,6 +41,14 @@ This is my personal portfolio — one page with my skills, projects, education a
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src=".github/images/workflow.svg" alt="Pawan Kumar animated workflow diagram" width="100%" />
+</p>
+
+<p align="center">
+  <img src=".github/images/demo.svg" alt="Pawan Kumar animated product demo" width="720" />
+</p>
 
 ## What's on the page
 
