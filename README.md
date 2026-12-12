@@ -42,14 +42,6 @@ This is my personal portfolio — one page with my skills, projects, education a
   </tr>
 </table>
 
-<p align="center">
-  <img src=".github/images/workflow.svg" alt="Pawan Kumar animated workflow diagram" width="100%" />
-</p>
-
-<p align="center">
-  <img src=".github/images/demo.svg" alt="Pawan Kumar animated product demo" width="720" />
-</p>
-
 ## What's on the page
 
 - A hero section with my intro
